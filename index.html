@@ -7,8 +7,36 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
-    alert('این وب سایت در حال توسعه است و ممکن است برخی از امکانات ان اجرا نشود.منتظر امکانات جدید باشید')
+<script>
+    !function(e,t,n){e.yektanetAnalyticsObject=n,e[n]=e[n]||function(){e[n].q.push(arguments)},e[n].q=e[n].q||[];var a=t.getElementsByTagName("head")[0],r=new Date,c="https://cdn.yektanet.com/superscript/4AKgXeUT/native-tensetree.vercel.app-43807/yn_pub.js?v="+r.getFullYear().toString()+"0"+r.getMonth()+"0"+r.getDate()+"0"+r.getHours(),s=t.createElement("link");s.rel="preload",s.as="script",s.href=c,a.appendChild(s);var l=t.createElement("script");l.async=!0,l.src=c,a.appendChild(l)}(window,document,"yektanet");
+  
+
+  document.getElementById('languageToggle').addEventListener('click', function() {
+    const englishElements = document.querySelectorAll('.english-text');
+    const persianElements = document.querySelectorAll('body > *:not(.english-text)');
+    
+    englishElements.forEach(el => {
+      el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    });
+    
+    persianElements.forEach(el => {
+      el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    });
+    
+    // Toggle button text
+    const buttonText = this.querySelector('span');
+    buttonText.textContent = buttonText.textContent === 'English' ? 'فارسی' : 'English';
+  });
+  const box = document.querySelector('.grammar-card')
+
+  document.querySelector(".fas").addEventListener("click", function() {
+    html2canvas(box, { scale: 2 }).then(canvas => {
+        const link = document.createElement('a');
+        link.download = 'myBox.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+    });
+});
 </script>
 <style>
 body {
@@ -862,10 +890,13 @@ body {
       <div class="md:w-1/3 bg-green-700 p-8 text-white flex flex-col items-center justify-center">
         <h2 class="text-2xl font-bold mb-2">محمد یونس روزبهانی</h2>
         <p class="text-green-200 mb-4">طراح و برنامه نویس ،فعال در حوضه زبان انگلیسی</p>
+        
         <div class="flex gap-4">
           <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-instagram"></i></a>
           <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-telegram"></i></a>
           <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-linkedin"></i></a>
+          <br><br>
+          
         </div>
       </div>
       <div class="md:w-2/3 p-8">
@@ -952,36 +983,6 @@ body {
 </footer>
 
 <!-- Language Toggle Script -->
-<script>
-    alert('این وب سایت در حال توسعه است و ممکن است برخی از امکانات ان اجرا نشود.منتظر امکانات جدید باشید')
 
-  document.getElementById('languageToggle').addEventListener('click', function() {
-    const englishElements = document.querySelectorAll('.english-text');
-    const persianElements = document.querySelectorAll('body > *:not(.english-text)');
-    
-    englishElements.forEach(el => {
-      el.style.display = el.style.display === 'none' ? 'block' : 'none';
-    });
-    
-    persianElements.forEach(el => {
-      el.style.display = el.style.display === 'none' ? 'block' : 'none';
-    });
-    
-    // Toggle button text
-    const buttonText = this.querySelector('span');
-    buttonText.textContent = buttonText.textContent === 'English' ? 'فارسی' : 'English';
-  });
-  const box = document.querySelector('.grammar-card')
-
-  document.querySelector(".fas").addEventListener("click", function() {
-    html2canvas(box, { scale: 2 }).then(canvas => {
-        const link = document.createElement('a');
-        link.download = 'myBox.png';
-        link.href = canvas.toDataURL('image/png');
-        link.click();
-    });
-});
-
-</script>
 </body>
 </html>
