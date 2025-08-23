@@ -1,1012 +1,987 @@
 <!DOCTYPE html>
-<html lang="en" dir="rtl">
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TenseTree - Learn English Tenses & Grammar</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        !function(e,t,n){e.yektanetAnalyticsObject=n,e[n]=e[n]||function(){e[n].q.push(arguments)},e[n].q=e[n].q||[];var a=t.getElementsByTagName("head")[0],r=new Date,c="https://cdn.yektanet.com/superscript/4AKgXeUT/native-tensetree.vercel.app-43807/yn_pub.js?v="+r.getFullYear().toString()+"0"+r.getMonth()+"0"+r.getDate()+"0"+r.getHours(),s=t.createElement("link");s.rel="preload",s.as="script",s.href=c,a.appendChild(s);var l=t.createElement("script");l.async=!0,l.src=c,a.appendChild(l)}(window,document,"yektanet");
-    </script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
-        
-        body {
-            font-family: 'Vazirmatn', sans-serif;
-            transition: all 0.3s ease;
-        }
-        
-        .accordion-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease;
-        }
-        
-        .accordion.active .accordion-content {
-            max-height: 1000px;
-        }
-        
-        .dark-mode {
-            background-color: #1a202c;
-            color: #e2e8f0;
-        }
-        
-        .dark-mode .card {
-            background-color: #2d3748;
-            border-color: #4a5568;
-        }
-        
-        .dark-mode .search-box {
-            background-color: #2d3748;
-            color: #e2e8f0;
-            border-color: #4a5568;
-        }
-        
-        .highlight {
-            background-color: #fef08a;
-            color: #1e293b;
-            padding: 0.2rem;
-            border-radius: 0.25rem;
-        }
-        
-        .fade-in {
-            animation: fadeIn 0.5s ease-in;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .rounded{
-            color: azure;
-        }
-         span{
-            color: rgb(0, 179, 255);
-         }
-        .fas{
-            color: #e2e8f0;
-        }
-        .text-2xl{
-            color: rgb(59 130 246 / 0.9) !important;
-        }
-        .text-xl, .ml-2{
-            color: #4a5568 !important;
-        }
-        .tens{
-            margin: 4rem auto 2rem auto;
-            
-            
-        }
-        .p{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .aboat{
-            width: 80%;
-            height: 69%;
-            font-size: 1.6rem;
-            /* overflow: scroll; */
-            background-color: #4a5568;
-            color: #e2e8f0;
-            border-radius: 1rem;
-            padding: 1.5rem;
-            border-right:9px solid rgb(59 130 246 / 0.9);
-            margin: 2.5rem auto;
-        }
-        .name{
-            color: rgb(59 130 246 / 0.9);
-        }
-        @media screen ,(width <500px) {
-            
-            .aboat{
-                font-size: 1rem;
-            }
-            
-        }
-        .t{
-            color: white !important;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>درخت زمان - Tense Tree</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
+    alert('این وب سایت در حال توسعه است و ممکن است برخی از امکانات ان اجرا نشود.منتظر امکانات جدید باشید')
+</script>
+<style>
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background-color: #f0fdf4;
+}
+.english-text {
+  direction: ltr;
+  text-align: left;
+}
+.grammar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.download-btn:hover {
+  background-color: #166534;
+}
+.language-switch {
+  transition: all 0.3s ease;
+}
+.language-switch:hover {
+  background-color: #166534;
+}
+.rtl {
+  direction: rtl;
+}
+.ltr {
+  direction: ltr;
+}
+
+.ti{
+    font-size: 25rem !important;
+    color: aqua;
+}
+</style>
 </head>
-<body class="bg-gray-50">
-    <!-- Header -->
-    <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-lg">
-        <div class="container mx-auto px-4 py-6">
+<body class="bg-green-50">
+<!-- Header -->
+<header class="bg-green-700 text-white shadow-lg">
+  <div class="container mx-auto px-4 py-6">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center mb-4 md:mb-0">
+        <div class="bg-white text-green-700 rounded-full p-3 mr-3">
+          <i class="fas fa-tree text-3xl"></i>
+        </div>
+        <div>
+          <h1 class="text-3xl font-bold">درخت زمان</h1>
+          <p class="text-green-200">Tense Tree - یادگیری گرامر انگلیسی به ساده‌ترین روش</p>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-4">
+        <a href="#tenses" class="px-4 py-2 rounded-lg hover:bg-green-600 transition">زمان‌ها</a>
+        <a href="#moods" class="px-4 py-2 rounded-lg hover:bg-green-600 transition">حالت‌ها</a>
+        <a href="#conditionals" class="px-4 py-2 rounded-lg hover:bg-green-600 transition">شرطی‌ها</a>
+        <a href="#modals" class="px-4 py-2 rounded-lg hover:bg-green-600 transition">مودال‌ها</a>
+        <a href="#about" class="px-4 py-2 rounded-lg hover:bg-green-600 transition">درباره من</a>
+        
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-green-600 to-green-800 text-white py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-4xl font-bold mb-6">گرامر انگلیسی را مانند یک درخت پرورش دهید!</h2>
+    <p class="text-xl mb-8 max-w-3xl mx-auto">
+      درخت زمان یک منبع جامع برای یادگیری تمام زمان‌ها و ساختارهای گرامری انگلیسی است. با مثال‌های کاربردی و توضیحات ساده، گرامر را برای همیشه یاد بگیرید.
+    </p>
+    <div class="flex justify-center gap-4">
+      <a href="#tenses" class="bg-white text-green-700 px-6 py-3 rounded-lg font-bold hover:bg-green-100 transition">شروع یادگیری</a>
+      <a href="#downloads" class="border-2 border-white px-6 py-3 rounded-lg font-bold hover:bg-white hover:text-green-700 transition">دانلود منابع</a>
+    </div>
+  </div>
+</section>
+
+<!-- Main Content -->
+<main class="container mx-auto px-4 py-12">
+  <!-- Tenses Section -->
+  <section id="tenses" class="mb-20">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">زمان‌های انگلیسی</h2>
+    
+    <!-- Present Tenses -->
+    <div class="mb-12">
+      <h3 class="text-2xl font-semibold text-green-700 mb-6 flex items-center">
+        <i class="fas fa-clock mr-3"></i> زمان حال (Present)
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Present Simple -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">حال ساده</h4>
+            <p class="text-green-100">Present Simple</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان عادت‌ها، حقایق کلی و موقعیت‌های دائمی استفاده می‌شود. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I work every day.</p>
+              <p>The sun rises in the east.</p>
+            </div>
             <div class="flex justify-between items-center">
-                <div class="flex items-center space-x-2">
-                    <i class="fas fa-tree text-2xl t"></i>
-                    <h1 class="text-2xl font-bold t">TenseTree</h1>
-                </div>
-                <div class="flex items-center space-x-4">
-                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-blue-700 transition">
-                        <i class="fas fa-moon"></i>
-                    </button>
-                    
-                </div>
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
             </div>
-            <div class="mt-8 text-center">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">یادگیری زمان‌های انگلیسی به ساده‌ترین روش</h2>
-                <p class="text-lg md:text-xl opacity-90 mb-8">آموزش کامل گرامر انگلیسی با مثال‌های فارسی و انگلیسی</p>
-                <div class="max-w-2xl mx-auto relative">
-                    <input type="text" id="search" placeholder="جستجوی زمان یا مبحث گرامری..." 
-                           class="w-full px-6 py-4 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400 shadow-lg search-box">
-                    <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-blue-500 text-white p-2 rounded-full hover:bg-blue-600 transition">
-                        <i class="fas fa-search"></i>
-                    </button>
-                </div>
+          </div>
+        </div>
+        
+        <!-- Present Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">حال استمراری</h4>
+            <p class="text-green-100">Present Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در حال حاضر در حال انجام هستند استفاده می‌شود. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I am studying right now.</p>
+              <p>She is working at the moment.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Present Perfect -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">حال کامل</h4>
+            <p class="text-green-100">Present Perfect</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان تجربیات یا کارهایی که در گذشته انجام شده‌اند اما اثرشان تا حال باقی است. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I have visited Paris.</p>
+              <p>She has finished her homework.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Present Perfect Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">حال کامل استمراری</h4>
+            <p class="text-green-100">Present Perfect Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در گذشته شروع شده‌اند و تا حال ادامه داشته‌اند. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I have been studying for 3 hours.</p>
+              <p>It has been raining all day.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Past Tenses -->
+    <div class="mb-12">
+      <h3 class="text-2xl font-semibold text-green-700 mb-6 flex items-center">
+        <i class="fas fa-history mr-3"></i> زمان گذشته (Past)
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Past Simple -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">گذشته ساده</h4>
+            <p class="text-green-100">Past Simple</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در گذشته مشخص انجام شده و تمام شده‌اند. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I went to school yesterday.</p>
+              <p>She finished her work last night.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Past Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">گذشته استمراری</h4>
+            <p class="text-green-100">Past Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در زمان مشخصی در گذشته در حال انجام بوده‌اند. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I was studying when you called.</p>
+              <p>They were playing football at 5 pm.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Past Perfect -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">گذشته کامل</h4>
+            <p class="text-green-100">Past Perfect</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که قبل از یک زمان مشخص در گذشته انجام شده بودند. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I had finished my homework before dinner.</p>
+              <p>She had left when we arrived.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Past Perfect Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">گذشته کامل استمراری</h4>
+            <p class="text-green-100">Past Perfect Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که قبل از زمان مشخصی در گذشته در حال انجام بوده و ادامه داشته‌اند. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I had been studying for 2 hours before you came.</p>
+              <p>She had been working there since 2010.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Future Tenses -->
+    <div class="mb-12">
+      <h3 class="text-2xl font-semibold text-green-700 mb-6 flex items-center">
+        <i class="fas fa-hourglass-start mr-3"></i> زمان آینده (Future)
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Future Simple -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">آینده ساده</h4>
+            <p class="text-green-100">Future Simple</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در آینده انجام خواهند شد. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I will call you tomorrow.</p>
+              <p>She will travel to Paris next month.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Future Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">آینده استمراری</h4>
+            <p class="text-green-100">Future Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که در زمان مشخصی در آینده در حال انجام خواهند بود. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I will be studying at this time tomorrow.</p>
+              <p>They will be traveling next week.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Future Perfect -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">آینده کامل</h4>
+            <p class="text-green-100">Future Perfect</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که قبل از زمان مشخصی в آینده انجام شده خواهند بود. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I will have finished my work by 5 pm.</p>
+              <p>She will have graduated by next year.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Future Perfect Continuous -->
+        <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+          <div class="bg-green-600 p-4 text-white">
+            <h4 class="text-xl font-bold">آینده کامل استمراری</h4>
+            <p class="text-green-100">Future Perfect Continuous</p>
+          </div>
+          <div class="p-6">
+            <p class="mb-4 text-gray-700"> برای بیان کارهایی که تا زمان مشخصی در آینده در حال انجام بوده و ادامه خواهند داشت. </p>
+            <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+              <p class="font-semibold">Example:</p>
+              <p>I will have been working here for 5 years by next month.</p>
+              <p>They will have been traveling for 2 weeks by tomorrow.</p>
+            </div>
+            <div class="flex justify-between items-center">
+              <button class="text-green-600 hover:text-green-800">
+                <i class="fas fa-info-circle"></i> جزئیات بیشتر
+              </button>
+              <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                <i class="fas fa-download mr-1"></i> دانلود
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Moods/Voices Section -->
+  <section id="moods" class="mb-20">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">حالت‌های فعل</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Active Voice -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">حالت فاعلی</h4>
+          <p class="text-green-100">Active Voice</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> زمانی که فاعل جمله انجام دهنده عمل باشد. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>The cat chased the mouse.</p>
+            <p>She writes a letter.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Passive Voice -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">حالت مفعولی</h4>
+          <p class="text-green-100">Passive Voice</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> زمانی که مفعول جمله در جایگاه فاعل قرار می‌گیرد و عمل بر روی آن انجام می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>The mouse was chased by the cat.</p>
+            <p>A letter is written by her.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Conditionals Section -->
+  <section id="conditionals" class="mb-20">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">جملات شرطی</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+      
+      <!-- Zero Conditional -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">شرطی صفر</h4>
+          <p class="text-green-100">Zero Conditional</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان حقایق علمی و کلی که همیشه درست هستند. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>If you heat ice, it melts.</p>
+            <p>If you mix red and blue, you get purple.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
             </div>
         </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="container mx-auto px-4 py-8">
-        <!-- Tenses Section -->
-        <section class="mb-12 fade-in">
-            <h2 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b-2 border-blue-200 pb-2 inline-block tens">زمان‌های انگلیسی</h2>
-            
-            <!-- Simple Tenses -->
-            <div class="mb-8">
-                <h3 class="text-xl font-semibold mb-4 text-gray-700 dark:text-gray-300 flex items-center">
-                    <i class="fas fa-layer-group ml-2"></i>
-                    زمان‌های ساده (Simple Tenses)
-                </h3>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Present Simple -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">حال ساده (Present Simple)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای عادت‌ها و حقایق کلی</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded ">فاعل + فعل ساده (برای سوم شخص مفرد +s)</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I eat breakfast at 7 AM.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من صبحانه را ساعت 7 می‌خورم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She works in a hospital.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او در یک بیمارستان کار می‌کند.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>The sun rises in the east.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">خورشید از شرق طلوع می‌کند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Past Simple -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">گذشته ساده (Past Simple)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهای تمام شده در گذشته</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">فاعل + فعل گذشته (دوم)</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I visited Paris last year.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من سال گذشته از پاریس دیدن کردم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She finished her homework.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او تکالیفش را تمام کرد.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They went to the cinema.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها به سینما رفتند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Future Simple -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">آینده ساده (Future Simple)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهای آینده</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">will/shall + فعل ساده</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I will call you tomorrow.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من فردا به تو زنگ می‌زنم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She will travel to Spain.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او به اسپانیا سفر خواهد کرد.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They will arrive at 8 PM.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها ساعت 8 شب می‌رسند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Continuous Tenses -->
-            <div class="mb-8">
-                <h3 class="text-xl font-semibold mb-4 text-gray-700 dark:text-gray-300 flex items-center">
-                    <i class="fas fa-spinner ml-2"></i>
-                    زمان‌های استمراری (Continuous Tenses)
-                </h3>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Present Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">حال استمراری (Present Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهای در حال انجام</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">am/is/are + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I am studying right now.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من در حال حاضر دارم مطالعه می‌کنم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She is cooking dinner.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او در حال پختن شام است.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They are playing football.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها در حال فوتبال بازی کردن هستند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Past Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">گذشته استمراری (Past Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهای در حال انجام در گذشته</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">was/were + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I was watching TV when you called.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من داشتم تلویزیون تماشا می‌کردم که تو زنگ زدی.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She was studying all night.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او تمام شب در حال مطالعه بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They were talking about the project.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها در مورد پروژه صحبت می‌کردند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Future Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">آینده استمراری (Future Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که در آینده در حال انجام خواهند بود</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">will be + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I will be traveling at this time tomorrow.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من فردا این موقع در حال سفر خواهم بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She will be working late tonight.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او امشب دیروقت در حال کار خواهد بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They will be waiting for us.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها در حال انتظار برای ما خواهند بود.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Perfect Tenses -->
-            <div class="mb-8">
-                <h3 class="text-xl font-semibold mb-4 text-gray-700 dark:text-gray-300 flex items-center">
-                    <i class="fas fa-check-circle ml-2"></i>
-                    زمان‌های کامل (Perfect Tenses)
-                </h3>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Present Perfect -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">حال کامل (Present Perfect)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهای تمام شده با ارتباط به حال</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">have/has + فعل سوم</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I have visited London twice.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من دو بار از لندن دیدن کرده‌ام.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She has finished her work.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او کارش را تمام کرده است.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They have known each other for years.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها سال‌هاست که همدیگر را می‌شناسند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Past Perfect -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">گذشته کامل (Past Perfect)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که قبل از کار دیگری در گذشته تمام شده بودند</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">had + فعل سوم</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I had finished my homework before the movie started.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من تکالیفم را قبل از شروع فیلم تمام کرده بودم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She had left when I arrived.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او وقتی من رسیدم رفته بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They had never seen such a beautiful sunset before.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها قبلاً هرگز چنین غروب زیبایی را ندیده بودند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Future Perfect -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">آینده کامل (Future Perfect)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که تا زمان مشخصی در آینده تمام خواهند شد</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">will have + فعل سوم</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I will have finished my project by Friday.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من تا جمعه پروژه‌ام را تمام کرده خواهم داشت.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She will have graduated by next summer.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او تا تابستان آینده فارغ‌التحصیل شده خواهد بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They will have moved to their new house by then.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها تا آن موقع به خانه جدیدشان نقل مکان کرده خواهند داشت.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Perfect Continuous Tenses -->
-            <div class="mb-8">
-                <h3 class="text-xl font-semibold mb-4 text-gray-700 dark:text-gray-300 flex items-center">
-                    <i class="fas fa-history ml-2"></i>
-                    زمان‌های کامل استمراری (Perfect Continuous Tenses)
-                </h3>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Present Perfect Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">حال کامل استمراری (Present Perfect Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که از گذشته شروع شده و تا حال ادامه داشته</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">have/has been + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I have been studying for three hours.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من سه ساعت است که دارم مطالعه می‌کنم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She has been working here since 2010.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او از سال 2010 اینجا کار می‌کند.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They have been waiting for the bus for 30 minutes.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها 30 دقیقه است که منتظر اتوبوس هستند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Past Perfect Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">گذشته کامل استمراری (Past Perfect Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که قبل از کار دیگری در گذشته در حال انجام بودند</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">had been + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I had been working for 5 hours when you called.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من 5 ساعت بود که داشتم کار می‌کردم وقتی تو زنگ زدی.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She had been studying all day before the exam.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او تمام روز قبل از امتحان در حال مطالعه بود.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They had been traveling for weeks before they arrived.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها هفته‌ها در حال سفر بودند قبل از اینکه برسند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Future Perfect Continuous -->
-                    <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                        <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                            <div class="flex justify-between items-center">
-                                <div>
-                                    <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">آینده کامل استمراری (Future Perfect Continuous)</h4>
-                                    <p class="text-gray-600 dark:text-gray-400 mt-1">برای کارهایی که تا زمان مشخصی در آینده در حال انجام خواهند بود</p>
-                                </div>
-                                <i class="fas fa-chevron-down transform transition-transform"></i>
-                            </div>
-                        </div>
-                        <div class="accordion-content px-5 pb-5">
-                            <div class="mb-4">
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">will have been + فعل + ing</p>
-                            </div>
-                            <div>
-                                <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                                <ul class="space-y-2">
-                                    <li class="flex justify-between">
-                                        <span>I will have been working here for 10 years by next month.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">من تا ماه آینده 10 سال است که اینجا کار می‌کنم.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>She will have been studying for 5 hours by the time you arrive.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">او تا زمانی که تو برسی 5 ساعت خواهد بود که مطالعه می‌کند.</span>
-                                    </li>
-                                    <li class="flex justify-between">
-                                        <span>They will have been traveling for a month by the time they return.</span>
-                                        <span class="text-gray-500 dark:text-gray-400">آنها تا زمانی که برگردند یک ماه خواهد بود که در حال سفر هستند.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Grammar Section -->
-        <section class="mb-12 fade-in">
-            <h2 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b-2 border-blue-200 pb-2 inline-block">گرامر انگلیسی</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Passive Voice -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">مجهول (Passive Voice)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">زمانی که فاعل عمل را انجام نمی‌دهد</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول:</h5>
-                            <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">فعل to be + فعل سوم</p>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>The book was written by Hemingway.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">کتاب توسط همینگوی نوشته شد.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>The house is being built.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">خانه در حال ساخته شدن است.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>The decision will be made tomorrow.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">تصمیم فردا گرفته خواهد شد.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Conditionals -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">شرطی‌ها (Conditionals)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">جمله‌های شرطی در انگلیسی</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">انواع:</h5>
-                            <div class="space-y-2">
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">Zero: If + present, present</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">First: If + present, will + verb</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">Second: If + past, would + verb</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">Third: If + past perfect, would have + verb</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>If you heat ice, it melts. (Zero)</span>
-                                    <span class="text-gray-500 dark:text-gray-400">اگر یخ را گرم کنی، آب می‌شود.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>If it rains, we will stay home. (First)</span>
-                                    <span class="text-gray-500 dark:text-gray-400">اگر باران ببارد، ما در خانه می‌مانیم.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>If I were rich, I would travel the world. (Second)</span>
-                                    <span class="text-gray-500 dark:text-gray-400">اگر پولدار بودم، دور دنیا سفر می‌کردم.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>If you had studied, you would have passed. (Third)</span>
-                                    <span class="text-gray-500 dark:text-gray-400">اگر درس خوانده بودی، قبول می‌شدی.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Modals -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">افعال مدال (Modals)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">افعال کمکی برای بیان توانایی، اجازه، احتمال و...</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">انواع:</h5>
-                            <div class="grid grid-cols-2 gap-2">
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">can (توانایی)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">could (توانایی گذشته)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">may (اجازه/احتمال)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">might (احتمال ضعیف)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">must (الزام)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">should (توصیه)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">will (آینده)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">would (شرطی)</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>I can swim very well.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">من خیلی خوب می‌توانم شنا کنم.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>You must finish your homework.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">تو باید تکالیفت را تمام کنی.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>She might come to the party.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">شاید او به مهمانی بیاید.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>We should eat more vegetables.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">ما باید سبزیجات بیشتری بخوریم.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Reported Speech -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">گفتار غیرمستقیم (Reported Speech)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">نقل قول کردن گفته‌های دیگران</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">قوانین:</h5>
-                            <div class="space-y-2">
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">زمان به گذشته می‌رود (Present → Past)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">ضمایر تغییر می‌کنند (I → he/she)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">قیدهای زمان تغییر می‌کنند (today → that day)</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>Direct: "I am happy."</span>
-                                    <span class="text-gray-500 dark:text-gray-400">مستقیم: "من خوشحالم."</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>Reported: He said he was happy.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">غیرمستقیم: او گفت که خوشحال است.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>Direct: "We will come tomorrow."</span>
-                                    <span class="text-gray-500 dark:text-gray-400">مستقیم: "ما فردا می‌آییم."</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>Reported: They said they would come the next day.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">غیرمستقیم: آنها گفتند که روز بعد می‌آیند.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Articles -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">حروف تعریف (Articles)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">a, an, the</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">قوانین:</h5>
-                            <div class="space-y-2">
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">a: قبل از اسم‌های قابل شمارش مفرد که با صامت شروع می‌شوند</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">an: قبل از اسم‌های قابل شمارش مفرد که با مصوت شروع می‌شوند</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">the: برای اسم‌های خاص یا مشخص</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>I saw a cat in the garden.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">من یک گربه در باغ دیدم.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>She is an honest person.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">او یک فرد صادق است.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>The sun is shining.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">خورشید می‌درخشد.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>We went to the park.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">ما به پارک رفتیم.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Comparatives & Superlatives -->
-                <div class="card bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-200 dark:border-gray-700">
-                    <div class="accordion p-5 cursor-pointer" onclick="toggleAccordion(this)">
-                        <div class="flex justify-between items-center">
-                            <div>
-                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400">تفضیلی و عالی (Comparatives & Superlatives)</h4>
-                                <p class="text-gray-600 dark:text-gray-400 mt-1">برای مقایسه کردن</p>
-                            </div>
-                            <i class="fas fa-chevron-down transform transition-transform"></i>
-                        </div>
-                    </div>
-                    <div class="accordion-content px-5 pb-5">
-                        <div class="mb-4">
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">فرمول‌ها:</h5>
-                            <div class="space-y-2">
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">صفات کوتاه: -er / -est (big → bigger → biggest)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">صفات بلند: more / most (beautiful → more beautiful → most beautiful)</p>
-                                <p class="bg-gray-100 dark:bg-gray-700 p-2 rounded">استثناها: good → better → best, bad → worse → worst</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="font-medium text-gray-700 dark:text-gray-300 mb-2">مثال‌ها:</h5>
-                            <ul class="space-y-2">
-                                <li class="flex justify-between">
-                                    <span>Ali is taller than Reza.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">علی از رضا بلندتر است.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>This is the most interesting book I've read.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">این جالب‌ترین کتابی است که خوانده‌ام.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>My car is faster than yours.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">ماشین من از مال تو سریع‌تر است.</span>
-                                </li>
-                                <li class="flex justify-between">
-                                    <span>She is the smartest student in the class.</span>
-                                    <span class="text-gray-500 dark:text-gray-400">او باهوش‌ترین دانش‌آموز کلاس است.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="p">
-                <h2 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b-2 border-blue-200 pb-2 inline-block tens">در باره ما </h2>
-                
-            </div>
-            <div class="aboat">
-                من
-                <i class="name"><محمد یونس روزبهانی/> </i>
-                هستم.برنامه نویس و طراح وب 
-                به فکر ایده های نو برای راحت تر کردن زندگی برای مردم کشورم و جهان هستم .
-                ایده ها از دل طبیعت به وجود می آیند. 
-            </div>
-        </section>
-       
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div>
-                    <h3 class="text-xl font-bold mb-4 flex items-center">
-                        <i class="fas fa-tree mr-2"></i>
-                        TenseTree
-                    </h3>
-                    <p class="text-gray-400">منبعی جامع برای یادگیری زمان‌ها و گرامر انگلیسی با مثال‌های فارسی و انگلیسی</p>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">لینک‌های مفید</h3>
-                    <ul class="space-y-2">
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">صفحه اصلی</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">زمان‌های انگلیسی</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">گرامر انگلیسی</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">تماس با ما</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">ارتباط با ما</h3>
-                    <div class="flex space-x-4 mb-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl"><i class="fab fa-telegram"></i></a>
-                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl"><i class="fab fa-twitter"></i></a>
-                    </div>
-                    <p class="text-gray-400">m.y.rozbahani@gmail.com</p>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
-                <p>© 2025 TenseTree. تمام حقوق محفوظ است.</p>
-            </div>
+      </div>
+      
+      <!-- First Conditional -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">شرطی نوع ۱</h4>
+          <p class="text-green-100">First Conditional</p>
         </div>
-    </footer>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان موقعیت‌های واقعی و محتمل در آینده. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>If it rains, we will stay at home.</p>
+            <p>If you study, you will pass the exam.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Second Conditional -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">شرطی نوع ۲</h4>
+          <p class="text-green-100">Second Conditional</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان موقعیت‌های غیرواقعی یا غیرمحتمل در حال یا آینده. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>If I were rich, I would travel the world.</p>
+            <p>If it snowed in summer, we would be surprised.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Third Conditional -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">شرطی نوع ۳</h4>
+          <p class="text-green-100">Third Conditional</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان موقعیت‌های غیرواقعی در گذشته و نتیجه‌ای که می‌توانست داشته باشد. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>If I had studied, I would have passed the exam.</p>
+            <p>If she had left earlier, she wouldn't have missed the train.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Mixed Conditional -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">شرطی ترکیبی</h4>
+          <p class="text-green-100">Mixed Conditional</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> ترکیبی از شرطی نوع ۲ و ۳ که شرایط گذشته را با نتیجه حال مرتبط می‌کند. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>If I had studied, I would be a doctor now.</p>
+            <p>If she had saved money, she wouldn't be poor today.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Modals Section -->
+  <section id="modals" class="mb-20">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">مودال‌ها</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Can/Could -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">can / could</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان توانایی، امکان و درخواست مودبانه استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>I can swim. (توانایی)</p>
+            <p>Could you help me? (درخواست مودبانه)</p>
+            <p>It could rain tomorrow. (امکان)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- May/Might -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">may / might</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان امکان، اجازه و حدس استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>May I go out? (اجازه)</p>
+            <p>It may rain later. (امکان)</p>
+            <p>She might be at home. (حدس)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Shall/Should -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">shall / should</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان پیشنهاد، توصیه و وظیفه استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>Shall we dance? (پیشنهاد)</p>
+            <p>You should study more. (توصیه)</p>
+            <p>I shall return. (قصد و نیت)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Will/Would -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">will / would</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان آینده، عادت گذشته و درخواست مودبانه استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>I will call you tomorrow. (آینده)</p>
+            <p>Would you help me? (درخواست مودبانه)</p>
+            <p>When I was young, I would play football. (عادت گذشته)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Must/Have to/Ought to -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">must / have to / ought to</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان الزام، ضرورت و توصیه قوی استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>You must stop at red light. (الزام)</p>
+            <p>I have to work tomorrow. (ضرورت)</p>
+            <p>You ought to apologize. (توصیه قوی)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Need/Dare -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">need / dare</h4>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> برای بیان نیاز و جسارت استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>You need to study more. (نیاز)</p>
+            <p>I dare you to jump! (جسارت)</p>
+            <p>Need I say more? (نیاز به صورت مودال)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Other Grammar Structures -->
+  <section class="mb-20">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">سایر ساختارهای گرامری مهم</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Infinitives -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">مصدر با to</h4>
+          <p class="text-green-100">Infinitives (to + verb)</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> شکل پایه فعل که با to همراه است و در موقعیت‌های مختلف استفاده می‌شود. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>I want to learn English.</p>
+            <p>To be or not to be, that is the question.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Gerunds -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">اسم مصدر</h4>
+          <p class="text-green-100">Gerunds (verb + ing)</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> شکل ing فعل که مانند اسم عمل می‌کند. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>Swimming is good exercise.</p>
+            <p>I enjoy reading books.</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Participles -->
+      <div class="grammar-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+        <div class="bg-green-600 p-4 text-white">
+          <h4 class="text-xl font-bold">صفت مفعولی</h4>
+          <p class="text-green-100">Participles</p>
+        </div>
+        <div class="p-6">
+          <p class="mb-4 text-gray-700"> شامل Present Participle (ing) و Past Participle (ed/3rd form) که در ساختارهای مختلف استفاده می‌شوند. </p>
+          <div class="english-text bg-green-50 p-4 rounded-lg mb-4">
+            <p class="font-semibold">Example:</p>
+            <p>The crying baby (Present Participle)</p>
+            <p>The broken window (Past Participle)</p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button class="text-green-600 hover:text-green-800">
+              <i class="fas fa-info-circle"></i> جزئیات بیشتر
+            </button>
+            <button class="download-btn bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+              <i class="fas fa-download mr-1"></i> دانلود
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Downloads Section -->
+  <section id="downloads" class="mb-20 bg-white rounded-xl shadow-lg p-8">
+    <h2 class="text-3xl font-bold text-green-800 mb-8 text-center border-b-4 border-green-200 pb-4">دانلود منابع آموزشی</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Tense Chart -->
+      <div class="border border-green-200 rounded-lg p-6 flex flex-col">
+        
+        <h3 class="text-xl font-bold text-green-700 mb-2">جدول زمان‌های انگلیسی</h3>
+        <p class="text-gray-600 mb-4">یک جدول کامل از تمام زمان‌های انگلیسی با مثال و ساختار</p>
+        <button class="download-btn bg-green-600 text-white px-4 py-2 rounded-lg w-full flex items-center justify-center">
+          <i class="fas fa-download mr-2"></i> دانلود (PDF)
+        </button>
+      </div>
+      
+      <!-- Grammar Rules -->
+      <div class="border border-green-200 rounded-lg p-6 flex flex-col">
+        
+        <h3 class="text-xl font-bold text-green-700 mb-2">قوانین مهم گرامری</h3>
+        <p class="text-gray-600 mb-4">خلاصه‌ای از مهم‌ترین قوانین گرامر انگلیسی</p>
+        <button class="download-btn bg-green-600 text-white px-4 py-2 rounded-lg w-full flex items-center justify-center">
+          <i class="fas fa-download mr-2"></i> دانلود (PDF)
+        </button>
+      </div>
+      
+      <!-- Exercises -->
+      <div class="border border-green-200 rounded-lg p-6 flex flex-col">
+        
+        <h3 class="text-xl font-bold text-green-700 mb-2">تمرینات گرامری</h3>
+        <p class="text-gray-600 mb-4">مجموعه‌ای از تمرینات برای تقویت گرامر انگلیسی</p>
+        <button class="download-btn bg-green-600 text-white px-4 py-2 rounded-lg w-full flex items-center justify-center">
+          <i class="fas fa-download mr-2"></i> دانلود (PDF)
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- About Me Section -->
+  <section id="about" class="bg-white rounded-xl shadow-lg overflow-hidden mb-20">
+    <div class="md:flex">
+      <div class="md:w-1/3 bg-green-700 p-8 text-white flex flex-col items-center justify-center">
+        <h2 class="text-2xl font-bold mb-2">محمد یونس روزبهانی</h2>
+        <p class="text-green-200 mb-4">طراح و برنامه نویس ،فعال در حوضه زبان انگلیسی</p>
+        <div class="flex gap-4">
+          <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-telegram"></i></a>
+          <a href="#" class="text-white hover:text-green-200 text-xl"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="md:w-2/3 p-8">
+        <h2 class="text-3xl font-bold text-green-800 mb-6">درباره من</h2>
+        <p class="text-gray-700 mb-6 leading-relaxed">
+          من محمد یونس روزبهانی، برنامه نویس و طراح وب با 2سال سابقه حرفه ای در این حوضه، علاقه مند به زبان انگلیسی و فعال در این حوضه 
+        </p>
+        <p class="text-gray-700 mb-6 leading-relaxed">
+          من معتقدم یادگیری گرامر نباید پیچیده و خسته‌کننده باشد. با روش‌های خلاقانه و مثال‌های کاربردی، می‌توان گرامر انگلیسی را به سادگی یاد گرفت و در مکالمه استفاده کرد.
+        </p>
+        <div class="bg-green-50 p-6 rounded-lg">
+          <h3 class="text-xl font-bold text-green-700 mb-4"> تخصص‌ها</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <i class="fas fa-check text-green-600 mt-1 ml-2"></i>
+              <span>طراح فرانت اند </span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check text-green-600 mt-1 ml-2"></i>
+              <span>برنامه نویس وب و طراحی بک اند </span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check text-green-600 mt-1 ml-2"></i>
+              <span>طراح ربات تلگرامی</span>
+            </li>
+           
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <script>
-        // Accordion functionality
-        function toggleAccordion(element) {
-            const accordion = element.closest('.accordion');
-            accordion.classList.toggle('active');
-            
-            const icon = element.querySelector('i');
-            icon.classList.toggle('rotate-180');
-            
-            const content = element.nextElementSibling;
-            if (content.style.maxHeight) {
-                content.style.maxHeight = null;
-            } else {
-                content.style.maxHeight = content.scrollHeight + "px";
-            }
-        }
-        
-        // Dark mode toggle
-        const themeToggle = document.getElementById('theme-toggle');
-        themeToggle.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            
-            const icon = themeToggle.querySelector('i');
-            if (document.body.classList.contains('dark-mode')) {
-                icon.classList.remove('fa-moon');
-                icon.classList.add('fa-sun');
-            } else {
-                icon.classList.remove('fa-sun');
-                icon.classList.add('fa-moon');
-            }
-        });
-        
-        // Search functionality
-        const searchInput = document.getElementById('search');
-        searchInput.addEventListener('input', () => {
-            const searchTerm = searchInput.value.toLowerCase();
-            const cards = document.querySelectorAll('.card');
-            
-            cards.forEach(card => {
-                const title = card.querySelector('h4').textContent.toLowerCase();
-                const summary = card.querySelector('p').textContent.toLowerCase();
-                
-                if (title.includes(searchTerm) || summary.includes(searchTerm)) {
-                    card.style.display = 'block';
-                    card.classList.add('fade-in');
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
-        
-        // Highlight matching text in search results
-        searchInput.addEventListener('keyup', () => {
-            const searchTerm = searchInput.value.trim();
-            if (searchTerm.length < 2) return;
-            
-            const regex = new RegExp(searchTerm, 'gi');
-            const elements = document.querySelectorAll('.card h4, .card p, .accordion-content li span:first-child');
-            
-            elements.forEach(el => {
-                const text = el.textContent;
-                const highlighted = text.replace(regex, match => `<span class="highlight">${match}</span>`);
-                el.innerHTML = highlighted;
-            });
-        });
-        
-        // Open first accordion by default
-        document.querySelector('.accordion').classList.add('active');
-        document.querySelector('.accordion-content').style.maxHeight = document.querySelector('.accordion-content').scrollHeight + "px";
-        document.querySelector('.accordion i').classList.add('rotate-180');
-    </script>
+<!-- Footer -->
+<footer class="bg-green-800 text-white py-12">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-xl font-bold mb-4 flex items-center">
+          <i class="fas fa-tree mr-2"></i> درخت زمان
+        </h3>
+        <p class="text-green-200"> منبعی جامع برای یادگیری گرامر انگلیسی با روشی ساده و کاربردی </p>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">لینک‌های سریع</h3>
+        <ul class="space-y-2">
+          <li><a href="#tenses" class="text-green-200 hover:text-white">زمان‌ها</a></li>
+          <li><a href="#moods" class="text-green-200 hover:text-white">حالت‌ها</a></li>
+          <li><a href="#conditionals" class="text-green-200 hover:text-white">شرطی‌ها</a></li>
+          <li><a href="#modals" class="text-green-200 hover:text-white">مودال‌ها</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">دانلودها</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-green-200 hover:text-white">جدول زمان‌ها</a></li>
+          <li><a href="#" class="text-green-200 hover:text-white">تمرینات گرامری</a></li>
+          <li><a href="#" class="text-green-200 hover:text-white">خلاصه قوانین</a></li>
+          <li><a href="#" class="text-green-200 hover:text-white">کتابچه آموزشی</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">تماس با ما</h3>
+        <ul class="space-y-2">
+          <li class="flex items-center">
+            <i class="fas fa-envelope ml-2"></i>
+            <span>m.y.rozbahani@gmail.com</span>
+          </li>
+          <li class="flex items-center">
+            <i class="fas fa-phone ml-2"></i>
+            <span>09166291434</span>
+          </li>
+          <li class="flex items-center">
+            <i class="fas fa-map-marker-alt ml-2"></i>
+            <span>بروجرد</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-green-700 mt-8 pt-8 text-center text-green-200">
+      <p>© 2025 Tense Tree. تمام حقوق محفوظ است.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Language Toggle Script -->
+<script>
+    alert('این وب سایت در حال توسعه است و ممکن است برخی از امکانات ان اجرا نشود.منتظر امکانات جدید باشید')
+
+  document.getElementById('languageToggle').addEventListener('click', function() {
+    const englishElements = document.querySelectorAll('.english-text');
+    const persianElements = document.querySelectorAll('body > *:not(.english-text)');
+    
+    englishElements.forEach(el => {
+      el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    });
+    
+    persianElements.forEach(el => {
+      el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    });
+    
+    // Toggle button text
+    const buttonText = this.querySelector('span');
+    buttonText.textContent = buttonText.textContent === 'English' ? 'فارسی' : 'English';
+  });
+  const box = document.querySelector('.grammar-card')
+
+  document.querySelector(".fas").addEventListener("click", function() {
+    html2canvas(box, { scale: 2 }).then(canvas => {
+        const link = document.createElement('a');
+        link.download = 'myBox.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+    });
+});
+
+</script>
 </body>
 </html>
