@@ -37,7 +37,9 @@
         link.click();
     });
 });
+
 </script>
+
 <style>
 body {
   font-family: 'Vazirmatn', sans-serif;
@@ -858,7 +860,7 @@ body {
         <h3 class="text-xl font-bold text-green-700 mb-2">جدول زمان‌های انگلیسی</h3>
         <p class="text-gray-600 mb-4">یک جدول کامل از تمام زمان‌های انگلیسی با مثال و ساختار</p>
         <button class="download-btn bg-green-600 text-white px-4 py-2 rounded-lg w-full flex items-center justify-center">
-          <i class="fas fa-download mr-2"></i> دانلود (PDF)
+          <i class="fas fa-download mr-2"></i><a href="../Documents/Hello guys, I have b.png" download="download">دانلود (PDF)</a>
         </button>
       </div>
       
@@ -868,7 +870,7 @@ body {
         <h3 class="text-xl font-bold text-green-700 mb-2">قوانین مهم گرامری</h3>
         <p class="text-gray-600 mb-4">خلاصه‌ای از مهم‌ترین قوانین گرامر انگلیسی</p>
         <button class="download-btn bg-green-600 text-white px-4 py-2 rounded-lg w-full flex items-center justify-center">
-          <i class="fas fa-download mr-2"></i> دانلود (PDF)
+          <i class="fas fa-download mr-2"></i><a href="../Desktop/گرامر.pdf"download="download">دانلود (PDF)</a> 
         </button>
       </div>
       
@@ -983,6 +985,150 @@ body {
 </footer>
 
 <!-- Language Toggle Script -->
+<div id="pos-article-text-109238"></div>
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- افزودن کتابخانه html2canvas برای ذخیره به عنوان تصویر -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<!-- افزودن کتابخانه jsPDF برای ذخیره به عنوان PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+    !function(e,t,n){e.yektanetAnalyticsObject=n,e[n]=e[n]||function(){e[n].q.push(arguments)},e[n].q=e[n].q||[];var a=t.getElementsByTagName("head")[0],r=new Date,c="https://cdn.yektanet.com/superscript/4AKgXeUT/native-tensetree.vercel.app-43807/yn_pub.js?v="+r.getFullYear().toString()+"0"+r.getMonth()+"0"+r.getDate()+"0"+r.getHours(),s=t.createElement("link");s.rel="preload",s.as="script",s.href=c,a.appendChild(s);var l=t.createElement("script");l.async=!0,l.src=c,a.appendChild(l)}(window,document,"yektanet");
+  
+  // تابع برای ذخیره کل صفحه به عنوان تصویر
+  function saveAsImage() {
+    html2canvas(document.body).then(function(canvas) {
+      const link = document.createElement('a');
+      link.download = 'tense-tree-screenshot.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    });
+  }
+
+  // تابع برای ذخیره کل صفحه به عنوان PDF
+  function saveAsPDF() {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF('p', 'mm', 'a4');
+    
+    // اضافه کردن محتوای صفحه به PDF
+    doc.html(document.body, {
+      callback: function(doc) {
+        doc.save('tense-tree-document.pdf');
+      },
+      x: 10,
+      y: 10,
+      width: 190, // عرض A4 به میلی‌متر
+      windowWidth: document.body.scrollWidth
+    });
+  }
+
+  // تابع برای ذخیره یک بخش خاص (کارت گرامر)
+  function saveCardAsImage(card) {
+    html2canvas(card).then(function(canvas) {
+      const title = card.querySelector('h4').textContent;
+      const link = document.createElement('a');
+      link.download = `tense-tree-${title}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    });
+  }
+
+  // اضافه کردن event listener به دکمه‌های ذخیره
+  document.addEventListener('DOMContentLoaded', function() {
+    // دکمه ذخیره در هدر
+    document.getElementById('savePageBtn').addEventListener('click', function() {
+      saveAsPDF(); // یا می‌توانید saveAsImage() را فراخوانی کنید
+    });
+
+    // دکمه‌های ذخیره در کارت‌های گرامر
+    const downloadButtons = document.querySelectorAll('.download-btn');
+    downloadButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const card = this.closest('.grammar-card');
+        saveCardAsImage(card);
+      });
+    });
+
+    // دکمه‌های جزئیات بیشتر
+    const infoButtons = document.querySelectorAll('.grammar-card .text-green-600');
+    infoButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const card = this.closest('.grammar-card');
+        const title = card.querySelector('h4').textContent;
+        alert(`اطلاعات بیشتر درباره ${title} به زودی اضافه خواهد شد.`);
+      });
+    });
+  });
+</script>
+
+<style>
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background-color: #f0fdf4;
+}
+.english-text {
+  direction: ltr;
+  text-align: left;
+}
+.grammar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.download-btn:hover {
+  background-color: #166534;
+}
+.language-switch {
+  transition: all 0.3s ease;
+}
+.language-switch:hover {
+  background-color: #166534;
+}
+.rtl {
+  direction: rtl;
+}
+.ltr {
+  direction: ltr;
+}
+
+.ti{
+    font-size: 25rem !important;
+    color: aqua;
+}
+
+/* استایل دکمه ذخیره در هدر */
+.save-btn {
+  background-color: #f59e0b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.save-btn:hover {
+  background-color: #d97706;
+}
+</style>
+</head>
+<body class="bg-green-50">
+<!-- Header -->
+
+
+<!-- بقیه محتوای صفحه بدون تغییر باقی می‌ماند -->
+
+<!-- Hero Section -->
 
 </body>
 </html>
